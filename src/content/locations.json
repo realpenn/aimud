@@ -1,0 +1,72 @@
+[
+  {
+    "id": "med_bay",
+    "name": "医疗舱",
+    "region": "lower_ring",
+    "description": "残旧医用舱室被冷白灯切成锋利的区块。你从急救仓醒来，空气里还残留着焦味和消毒剂气息。",
+    "x": 18,
+    "y": 28,
+    "connectedLocationIds": ["lower_market", "security_station"],
+    "npcIds": ["lian"],
+    "imageAssetId": "location-med-bay"
+  },
+  {
+    "id": "lower_market",
+    "name": "下层集市",
+    "region": "lower_ring",
+    "description": "摊位、废线缆与黑市终端挤成狭窄巷道。居民在缺粮和封锁下愈发暴躁，消息流通却比任何地方都快。",
+    "x": 34,
+    "y": 58,
+    "connectedLocationIds": ["med_bay", "security_station", "eco_dome"],
+    "npcIds": ["qixing", "mira"],
+    "imageAssetId": "location-lower-market"
+  },
+  {
+    "id": "security_station",
+    "name": "安保站",
+    "region": "security",
+    "description": "厚重气闸与监控墙保持着企业时代的秩序幻觉。每一块屏幕都在提醒你，这座城市仍被某种规则紧紧攥住。",
+    "x": 42,
+    "y": 24,
+    "connectedLocationIds": ["med_bay", "lower_market", "eco_dome"],
+    "npcIds": ["kline"],
+    "imageAssetId": "location-security-station"
+  },
+  {
+    "id": "eco_dome",
+    "name": "生态穹顶",
+    "region": "eco_dome",
+    "description": "穹顶的玻璃弧面下，植物生长灯忽明忽暗。营养液管线渗漏，作物叶片出现了不该存在的黑色纹路。",
+    "x": 58,
+    "y": 48,
+    "connectedLocationIds": ["lower_market", "security_station", "hangar_port"],
+    "requiredFlags": ["route_eco_dome"],
+    "npcIds": ["sol", "noa7"],
+    "imageAssetId": "location-eco-dome"
+  },
+  {
+    "id": "hangar_port",
+    "name": "机库港",
+    "region": "hangar",
+    "description": "半失压机库里悬着数艘改装船，外层舱壁满是补丁。远端接收阵列仍在捕捉某个来自黑暗深空的微弱回音。",
+    "x": 76,
+    "y": 66,
+    "connectedLocationIds": ["eco_dome", "core_tower"],
+    "requiredFlags": ["route_hangar_port"],
+    "npcIds": ["vega"],
+    "imageAssetId": "location-hangar-port"
+  },
+  {
+    "id": "core_tower",
+    "name": "核心塔",
+    "region": "core",
+    "description": "城市主控塔像一根冰冷的脊柱穿透整座殖民环。中央核心在塔顶低鸣，等待最后的对话与抉择。",
+    "x": 84,
+    "y": 20,
+    "connectedLocationIds": ["hangar_port"],
+    "requiredFlags": ["route_core_tower"],
+    "requiredAccessLevel": 2,
+    "npcIds": ["aurora"],
+    "imageAssetId": "location-core-tower"
+  }
+]

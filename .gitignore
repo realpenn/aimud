@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.env
+.env.*
+*.log
+log/
+data/saves/
+data/stories/*.json
+!data/stories/star-ring-remnants.json

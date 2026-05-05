@@ -1,0 +1,20 @@
+[
+  {
+    "id": "corporate_order",
+    "name": "企业秩序派",
+    "description": "相信稳定、高压和中央调度是殖民城市生存的唯一方法。",
+    "defaultReputation": 0
+  },
+  {
+    "id": "lower_residents",
+    "name": "下层居民",
+    "description": "在资源短缺和封锁中求生的普通居民网络，对企业长期不信任。",
+    "defaultReputation": 10
+  },
+  {
+    "id": "autonomy_front",
+    "name": "自治阵线",
+    "description": "主张削弱中央 AI 与企业控制，让人类重新接管未来。",
+    "defaultReputation": 0
+  }
+]

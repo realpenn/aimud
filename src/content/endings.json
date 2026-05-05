@@ -1,0 +1,17 @@
+[
+  {
+    "id": "restore_order",
+    "name": "恢复秩序",
+    "description": "你选择重启中央 AI。曙光环恢复稳定，但人类再一次把自由让渡给算法。"
+  },
+  {
+    "id": "human_autonomy",
+    "name": "人类自治",
+    "description": "你选择关闭中央 AI。城市归还给人类，但未来将伴随剧烈风险与代价。"
+  },
+  {
+    "id": "hybrid_protocol",
+    "name": "共治协议",
+    "description": "你促成了一份脆弱但前所未有的人机共治协议。曙光环获得了重写规则的机会。"
+  }
+]

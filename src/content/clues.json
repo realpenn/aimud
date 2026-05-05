@@ -1,0 +1,27 @@
+[
+  {
+    "id": "clue_ai_lockdown",
+    "title": "中央 AI 封锁",
+    "description": "中央 AI 主动提升封锁等级，把城市切成多个无法互信的隔舱。"
+  },
+  {
+    "id": "clue_corporate_coverup",
+    "title": "企业掩盖事故",
+    "description": "企业曾人为篡改事故报告，把关键失误推给系统故障。"
+  },
+  {
+    "id": "clue_external_signal",
+    "title": "深空外部信号",
+    "description": "机库截获的信号证明曙光环并非孤立存在，封锁外可能还有变量。"
+  },
+  {
+    "id": "clue_ecosystem_failure",
+    "title": "生态系统衰退",
+    "description": "生态穹顶将在短期内发生级联衰退，城市没有太多时间了。"
+  },
+  {
+    "id": "clue_noa_memory",
+    "title": "NOA-7 维护日志",
+    "description": "NOA-7 的残存记录证明事故发生当天有人主动修改过维护权限。"
+  }
+]
